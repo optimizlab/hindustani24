@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" rx="220" fill="#E9362B"/>
+<rect x="90" y="260" width="844" height="504" rx="150" fill="#fff" stroke="#C91912" stroke-width="22"/>
+<path d="M270 390h-62v244h62V535h128v99h62V390h-62v91H270z" fill="#2454B8"/>
+<path d="M520 390h-62v244h62V390zm-31-55a22 22 0 1 0 0 44 22 22 0 0 0 0-44z" fill="#2454B8"/>
+<text x="610" y="570" font-family="Arial,sans-serif" font-size="190" font-weight="800" fill="#E9362B">24</text>
+<text x="790" y="635" font-family="Arial,sans-serif" font-size="66" font-weight="700" fill="#171717">.com</text>
+</svg>

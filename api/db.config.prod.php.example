@@ -1,0 +1,8 @@
+<?php
+define('DB_HOST', 'localhost');
+define('DB_NAME', 'u_your_hindustani24_db');
+define('DB_USER', 'u_your_db_user');
+define('DB_PASS', 'your_strong_password');
+define('DB_PREFIX', 'h24_');
+define('JWT_SECRET', 'replace_with_64_char_random_secret');
+?>
