@@ -1,5 +1,7 @@
 # hindustani24
 
+Breaking News, Classifieds, Chat & Meet People from India!
+
 A new Flutter project.
 
 ## Getting Started
